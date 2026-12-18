@@ -32,8 +32,8 @@ export const homeAxes: ResearchAxis[] = [
       fa: "پیش‌بینی و مسائل معکوس",
     },
     body: {
-      en: "Multivariate time-series pipelines in practice, and inverse problems approached with score-based diffusion.",
-      fa: "خط لوله سری زمانی چندمتغیره در عمل، و مسائل معکوس با انتشار مبتنی بر امتیاز.",
+      en: "Deep-learning methods and practical pipelines for multivariate time-series forecasting, alongside inverse problems approached with score-based diffusion.",
+      fa: "روش‌های یادگیری عمیق و خط لوله‌های عملی برای پیش‌بینی سری‌های زمانی چندمتغیره، در کنار مسائل معکوس با انتشار مبتنی بر امتیاز.",
     },
   },
 ];
