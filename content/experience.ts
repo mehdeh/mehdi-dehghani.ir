@@ -38,8 +38,8 @@ export const experience: ExperienceEntry[] = [
   },
   {
     org: {
-      en: "Rahian Software Development",
-      fa: "توسعه نرم‌افزار راهیان",
+      en: "Rahian Tose-e Software",
+      fa: "راهیان توسعه نرم‌افزار",
     },
     dates: { en: "2015 — 2019", fa: "۱۳۹۴ — ۱۳۹۸" },
     place: { en: "Tehran, Iran", fa: "تهران" },
