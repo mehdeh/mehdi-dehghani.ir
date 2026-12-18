@@ -18,23 +18,23 @@ export const role: Localized<string> = {
 };
 
 export const tagline: Localized<string> = {
-  en: "Generative models, diffusion, and compact neural architectures",
-  fa: "مدل‌های مولد، انتشار و معماری‌های عصبی فشرده",
+  en: "Neural network representations, intrinsic dimension, and generative models",
+  fa: "بازنمایی شبکه‌های عصبی، بعد ذاتی و مدل‌های مولد",
 };
 
 export const intro: Localized<string> = {
-  en: "I work on generative models — especially diffusion and score-based methods — with an interest in compact, interpretable architectures. My M.Sc. thesis at Tarbiat Modares University develops an improved diffusion-based generative model. Alongside research, I build forecasting pipelines and teach Python, machine learning, and deep learning.",
-  fa: "روی مدل‌های مولد کار می‌کنم — به‌ویژه روش‌های انتشار و مبتنی بر امتیاز — با علاقه به معماری‌های فشرده و تفسیرپذیر. پایان‌نامه کارشناسی ارشدم در دانشگاه تربیت مدرس یک مدل مولد بهبودیافته بر پایه انتشار است. در کنار پژوهش، خط لوله پیش‌بینی سری زمانی می‌سازم و پایتون، یادگیری ماشین و یادگیری عمیق تدریس می‌کنم.",
+  en: "I am an AI researcher and software developer interested in understanding the structure and complexity of neural networks. My current research studies intrinsic dimension and learned representations across weight, function, and behavioral spaces, using empirical analysis of model populations. I also work on diffusion-based generative models, compact architectures, and practical deep-learning systems, and teach Python, machine learning, and deep learning.",
+  fa: "پژوهشگر هوش مصنوعی و توسعه‌دهنده نرم‌افزار هستم و به مطالعه ساختار و پیچیدگی شبکه‌های عصبی می‌پردازم. پژوهش فعلی من بر بررسی بعد ذاتی و بازنمایی‌های آموخته‌شده در فضاهای وزن، تابع و رفتار شبکه‌ها متمرکز است و در آن از تحلیل تجربی جمعیت مدل‌ها استفاده می‌کنم. در کنار این مسیر، روی مدل‌های مولد مبتنی بر انتشار، معماری‌های فشرده و سامانه‌های عملی یادگیری عمیق نیز کار می‌کنم و پایتون، یادگیری ماشین و یادگیری عمیق تدریس می‌کنم.",
 };
 
 export const aboutLead: Localized<string> = {
-  en: "I am a computer scientist based in Tehran. After a software-engineering degree at Yazd University and years building production systems — CRM, Persian OCR, access control — I returned to research on generative models. The through-line is the same: compact methods that do something precise.",
-  fa: "دانشمند کامپیوتر ساکن تهران هستم. پس از مهندسی نرم‌افزار در دانشگاه یزد و سال‌ها ساخت سامانه‌های واقعی — CRM، OCR فارسی، کنترل تردد — به پژوهش روی مدل‌های مولد برگشتم. نخ تسبیح کارها یکی است: روش‌های فشرده که کار مشخصی را درست انجام دهند.",
+  en: "I am an AI researcher and software developer focused on understanding how neural networks represent information and what determines their effective complexity. My current work explores intrinsic dimension across weight, function, and behavioral spaces, comparing model populations and the geometry of their outputs. I am also interested in diffusion-based generative models, compact architectures, and building practical tools that make research ideas testable.",
+  fa: "پژوهشگر هوش مصنوعی و توسعه‌دهنده نرم‌افزار هستم. تمرکز اصلی من در پژوهش، فهم این است که شبکه‌های عصبی چگونه اطلاعات را بازنمایی می‌کنند و چه عواملی پیچیدگی مؤثر آن‌ها را تعیین می‌کند. در کار فعلی‌ام، بعد ذاتی را در فضاهای وزن، تابع و رفتار شبکه‌ها بررسی می‌کنم و با تحلیل جمعیت مدل‌ها، ساختار و هندسه خروجی آن‌ها را مقایسه می‌کنم. همچنین به مدل‌های مولد مبتنی بر انتشار، معماری‌های فشرده و ساخت ابزارهای عملی برای آزمودن ایده‌های پژوهشی علاقه‌مندم.",
 };
 
 export const academicNote: Localized<string> = {
-  en: "Course presentations have included pitch estimation with fuzzy methods, rotation-invariant face recognition, voice transformation, time-varying spectrum estimation, virtual reality, evolutionary multi-objective optimization, tensor methods in vision, discrete contrastive diffusion, contrastive clustering, and denoising diffusion models.",
-  fa: "در درس‌های دانشگاه موضوعاتی از جمله تخمین زیروبمی گفتار با روش‌های فازی، بازشناسی چهره ناوردا نسبت به چرخش، تبدیل صدا، تخمین طیف متغیر با زمان، واقعیت مجازی، بهینه‌سازی چندهدفه تکاملی، روش‌های تانسوری در بینایی، انتشار تقابلی گسسته، خوشه‌بندی تقابلی و مدل‌های انتشار نویززدا ارائه کرده‌ام.",
+  en: "My academic work and independent studies have covered generative models, diffusion and score-based methods, representation learning, dimensionality reduction, optimization, and computer vision.",
+  fa: "مطالعات دانشگاهی و پژوهشی من حوزه‌هایی مانند مدل‌های مولد، روش‌های انتشار و مبتنی بر امتیاز، یادگیری بازنمایی، کاهش بُعد، بهینه‌سازی و بینایی ماشین را دربر می‌گیرد.",
 };
 
 export const location: Localized<string> = {
@@ -53,7 +53,7 @@ export const socials: SocialLink[] = [
   {
     id: "github",
     href: "https://github.com/mehdeh",
-    label: { en: "GitHub", fa: "گیتهاب" },
+    label: { en: "GitHub", fa: "گیت‌هاب" },
   },
   {
     id: "linkedin",
