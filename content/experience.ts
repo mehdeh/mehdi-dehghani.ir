@@ -9,7 +9,7 @@ export type ExperienceEntry = {
 
 export const experience: ExperienceEntry[] = [
   {
-    org: { en: "Startup MMMF", fa: "استارتاپ MMMF" },
+    org: { en: "NXIS", fa: "استارتاپ NXIS" },
     dates: { en: "2024 — present", fa: "۱۴۰۳ — اکنون" },
     place: { en: "Tehran, Iran", fa: "تهران" },
     bullets: {
